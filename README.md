@@ -2,6 +2,9 @@
 
 Dashboard interaktif berbasis **Streamlit** untuk menganalisis data properti kos (kosan) di berbagai kota. Dashboard ini membantu mengeksplorasi hubungan antara harga, fasilitas, dan kepuasan penghuni.
 
+##Link URL Publik
+https://g6geyxmrjddsmgdsahvzg3.streamlit.app/
+
 ## 📊 Isi Dashboard
 
 ### Filter
